@@ -3,7 +3,8 @@ import axios from 'axios'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import { toast } from 'sonner'
 import { useRestaurantStore } from './useRestaurantStore'
-const API_ENDPOINT = 'http://localhost:8000/api/v1/menu'
+const API_ENDPOINT = 'https://mernprojapp.onrender.com/api/v1/menu'
+// const API_ENDPOINT = 'http://localhost:8000/api/v1/menu'
 axios.defaults.withCredentials=true
 type MenuState = {
     loading: boolean,

@@ -5,7 +5,7 @@ import { toast } from 'sonner'
 import { MenuItem, RestaurantState} from '@/types/restaurantType'
 import { Orders } from '@/types/orderType'
 
-const API_ENDPOINT = 'http://localhost:8000/api/v1/restaurant'
+const API_ENDPOINT = 'https://mernprojapp.onrender.com/api/v1/restaurant'
 axios.defaults.withCredentials = true
 export const useRestaurantStore = create<RestaurantState>()(persist((set, get) => ({
     loading: false,

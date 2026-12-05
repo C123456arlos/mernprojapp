@@ -2,9 +2,9 @@ import type { Request, Response } from "express";
 import { Restaurant } from "../models/restaurant.model.ts"
 import { Order } from "../models/order.model.ts"
 import dotenv from 'dotenv'
+import Stripe from "stripe"
 
 dotenv.config()
-import Stripe from "../node_modules/stripe/cjs/stripe.cjs.node.js"
 const stripe= new Stripe(process.env.STRIPE_SECRET_KEY!)
 type CheckoutSessionRequest = {
     cartItems: {

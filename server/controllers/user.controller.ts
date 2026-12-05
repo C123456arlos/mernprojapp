@@ -1,7 +1,7 @@
 // import {  Request, Response  } from "express"
 import express, { type Express, type Request, type Response } from 'express';
 import { User } from "../models/user.model.ts"
-import bcrypt from '../node_modules/bcryptjs/umd/index.js'
+import bcrypt from 'bcrypt'
 import crypto from 'crypto'
 import cloudinary from "../utils/cloudinary.ts"
 import { generateVerificationCode } from "../utils/generateVerificationCode.ts"

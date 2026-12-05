@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "allowImportingTsExtensions":true,
+    "emitDeclarationOnly": false,
+    "rewriteRelativeImportExtensions": true,
+    "module":"NodeNext"
+  },
+  "include": [
+    "./**/*.ts"
+, "db/connectDB.js"  ],
+  "exclude": [
+    "node_modules"
+  ],
+  "ts-node": {"esm": true} 
+}
